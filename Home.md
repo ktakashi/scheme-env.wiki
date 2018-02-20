@@ -1,7 +1,7 @@
 # Scheme Environment Tool manuals
 
 ## For users
-* System requirements
+* [System requirements](https://github.com/ktakashi/scheme-env/wiki/SystemRequirements)
 * How to use
 
 ## For developers
