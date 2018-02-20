@@ -47,6 +47,6 @@ Sometimes you want to remove installed Scheme systems. (free up your HDD or so?)
 
 `$ scheme-env remove chibi-scheme@0.8`
 
-Then the specified Scheme system will be removed from your Scheme Enviromnent Tool.
+Then the specified Scheme system will be removed from your Scheme Environment Tool.
 
 NOTE: this command cannot be done to host Scheme system (the latest Sagittarius)
