@@ -43,4 +43,10 @@ By default, the default implementation is the same as host Scheme system (the la
 
 ## Removing installed Scheme system
 
-TBD
+Sometimes you want to remove installed Scheme systems. (free up your HDD or so?). In such a case, you can use `remove` command like this:
+
+`$ scheme-env remove chibi-scheme@0.8`
+
+Then the specified Scheme system will be removed from your Scheme Enviromnent Tool.
+
+NOTE: this command cannot be done to host Scheme system (the latest Sagittarius)
