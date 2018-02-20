@@ -2,7 +2,7 @@
 
 ## For users
 * [System requirements](https://github.com/ktakashi/scheme-env/wiki/SystemRequirements)
-* How to use
+* [How to use](https://github.com/ktakashi/scheme-env/wiki/HowToUse)
 
 ## For developers
 * How to add your favourite implementation
