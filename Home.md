@@ -8,4 +8,5 @@
 * How to add your favourite implementation
 
 ## Others
+* [Tips](https://github.com/ktakashi/scheme-env/wiki/Tips)
 * [TODOs](https://github.com/ktakashi/scheme-env/wiki/TODO)
