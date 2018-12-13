@@ -14,7 +14,14 @@ prim5.c: In function ‘s_showalloc’:
 prim5.c:329:85: error: ‘td of ’ directive output may be truncated writing 6 bytes into a region of size between 0 and 18 [-Werror=format-truncation=]
    snprintf(fmtbuf, FMTBUFSIZE, "%%#0%dtx %%#0%dtx (+ %%#0%dtx bytes @ %%#0%dtx) %%%dtd of %%%dtd\n",
 ```
-The easiest way to get out from this crappy incompatibility of GCC version, you can simply use `clang` like the following:
+There are 2 ways to resolve this issue:
+1. Using Clang
+2. Specifying `-Wno-format-truncation`
+The first option is like this
 ```shell
 $ CC=clang scheme-env install chez
+```
+The second option is like this
+```shell
+$ CFLAGS="-Wno-format-truncation" scheme-env install chez
 ```
