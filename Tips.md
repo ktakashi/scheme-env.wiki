@@ -7,3 +7,14 @@ Since `glibc` 2.26, the `xlocale.h` is removed and Chez v9.5 depends on this fil
 ```shell
 $ sudo ln -s /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h /usr/include/x86_64-linux-gnu/xlocale.h
 ```
+### How to install Chez v9.5 with `gcc` >= 8.2.0
+On GCC 8.2.0 or greater, you may get an error like the following:
+```
+prim5.c: In function ‘s_showalloc’:
+prim5.c:329:85: error: ‘td of ’ directive output may be truncated writing 6 bytes into a region of size between 0 and 18 [-Werror=format-truncation=]
+   snprintf(fmtbuf, FMTBUFSIZE, "%%#0%dtx %%#0%dtx (+ %%#0%dtx bytes @ %%#0%dtx) %%%dtd of %%%dtd\n",
+```
+The easiest way to get out from this crappy incompatibility of GCC version, you can simply use `clang` like the following:
+```shell
+$ CC=clang scheme-env install chez
+```
