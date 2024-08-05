@@ -50,3 +50,20 @@ Sometimes you want to remove installed Scheme systems. (free up your HDD or so?)
 Then the specified Scheme system will be removed from your Scheme Environment Tool.
 
 NOTE: this command cannot be done to host Scheme system (the latest Sagittarius)
+
+## Adding external library
+
+You can install external libraries by using `sitelib` command
+
+Below is an example:
+`$ scheme-env sitelib climate lib/`
+
+The `sitelib` command supports catalog install as well. The format of a catalog is as follows:
+```scheme
+(
+  (name "$library")        ;; library name
+  (implementation "$impl") ;; [Optional] specific implementation
+  (archive "$uri")         ;; location of the archive file
+  (source "$uri")          ;; Directory to be copied
+)
+```
